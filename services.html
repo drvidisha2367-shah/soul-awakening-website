@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healing Services & Programs | Soul Awakening</title>
+    <meta name="description" content="Explore Soul Awakening's comprehensive catalog of healing pathways, including Bhaktamar healing, Seven Chakra healing, Tarot, Vastu consultations, and child growth programs.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Organic Background Blobs -->
+    <div class="blob-container">
+        <div class="organic-blob blob-1"></div>
+        <div class="organic-blob blob-2"></div>
+        <div class="organic-blob blob-3"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo" id="nav-logo">
+                <img src="assets/logo.jpg" alt="Soul Awakening Logo" class="logo-img">
+                Soul Awakening
+            </a>
+            <div class="header-right-side">
+                <nav class="nav-links" id="main-nav">
+                    <a href="index.html">Home</a>
+                    <a href="services.html" class="active">All Services</a>
+                    <a href="about.html">About Us</a>
+                </nav>
+                <div class="header-actions">
+                    <button class="soundscape-btn" id="sound-toggle" title="Toggle Soundscape" aria-label="Toggle Tibetan Singing Bowl Soundscape">
+                        <i class="fa-solid fa-volume-xmark"></i>
+                        <span class="sound-text">Ambient Sound</span>
+                    </button>
+                    <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20healing%20session." target="_blank" class="cta-btn" id="nav-book-btn">Book Session</a>
+                    <button class="mobile-nav-toggle" id="mobile-menu-btn" aria-label="Toggle Navigation Menu">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="services-page-main">
+        <section class="services-hero-section">
+            <div class="section-container">
+                <div class="services-hero-header">
+                    <span class="section-tag">Explore Pathways</span>
+                    <h1 class="services-hero-title">Healing Offerings</h1>
+                    <p class="services-hero-desc">Discover our range of spiritual practices, dowsing divination, and vastu consultations. Filter by category to find the session that fits your intention.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Directory section with filters -->
+        <section class="services-directory-section">
+            <div class="section-container">
+                
+                <!-- Category Filter Controls -->
+                <div class="directory-filters">
+                    <button class="filter-btn active" data-filter="all">All Offerings</button>
+                    <button class="filter-btn" data-filter="energy">Energy Healing</button>
+                    <button class="filter-btn" data-filter="readings">Intuitive Readings</button>
+                    <button class="filter-btn" data-filter="counsel">Counsel & Coaching</button>
+                    <button class="filter-btn" data-filter="vastu">Vastu & Space</button>
+                    <button class="filter-btn" data-filter="programs">Programs & Classes</button>
+                </div>
+
+                <div class="directory-grid" id="directory-grid">
+                    
+                    <!-- 1. Seven Chakra Healing -->
+                    <div class="directory-card" data-category="energy">
+                        <div class="card-category-badge">Energy Healing</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Seven Chakra Healing</h3>
+                        </div>
+                        <p class="service-desc">A holistic healing practice that helps balance and activate the body's seven energy centers (chakras). It aims to restore emotional, mental, physical, and spiritual well-being, improving overall wellness.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Seven%20Chakra%20Healing%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 2. Bhaktamar Healing -->
+                    <div class="directory-card" data-category="energy">
+                        <div class="card-category-badge">Energy Healing</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Bhaktamar Healing</h3>
+                        </div>
+                        <p class="service-desc">A spiritual healing technique based on the sacred Bhaktamar Stotra. It utilizes powerful vibrations and positive energies to promote emotional balance, protection, and spiritual growth.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Bhaktamar%20Healing%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 3. Bhaktamar Healing with Sigils -->
+                    <div class="directory-card" data-category="energy">
+                        <div class="card-category-badge">Energy Healing</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Bhaktamar Healing with Sigils</h3>
+                        </div>
+                        <p class="service-desc">An advanced healing method combining the energy of Bhaktamar Stotra with customized sigils (symbolic energy codes). It strengthens intentions, removes blockages, and deepens outcomes.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Bhaktamar%20Healing%20with%20Sigils%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 4. Switch Words Healing -->
+                    <div class="directory-card" data-category="energy">
+                        <div class="card-category-badge">Energy Healing</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Switch Words Healing</h3>
+                        </div>
+                        <p class="service-desc">Utilizes powerful words and phrases to activate positive changes in the subconscious mind. Designed to help attract abundance, confidence, health, and emotional stability.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Switch%20Words%20Healing%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 5. Crystal Healing -->
+                    <div class="directory-card" data-category="energy">
+                        <div class="card-category-badge">Energy Healing</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Crystal Healing</h3>
+                        </div>
+                        <p class="service-desc">Uses natural crystals and gemstones selected based on individual needs and intentions. Helps improve positivity, emotional stability, and energetic alignment.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Crystal%20Healing%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 6. Pendulum Dowsing -->
+                    <div class="directory-card" data-category="readings">
+                        <div class="card-category-badge">Intuitive Readings</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Pendulum Dowsing</h3>
+                        </div>
+                        <p class="service-desc">A divination and energy-reading technique used to gain clarity and guidance. Helps identify energy imbalances, answer specific questions, and support decision-making.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Pendulum%20Dowsing%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 7. Jain Tarot Card Reading -->
+                    <div class="directory-card" data-category="readings">
+                        <div class="card-category-badge">Intuitive Readings</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Jain Tarot Card Reading</h3>
+                        </div>
+                        <p class="service-desc">A spiritual guidance session combining intuitive wisdom with Jain principles. Cards are used to gain clarity on life situations, relationships, career, and personal growth.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Jain%20Tarot%20Card%20Reading%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 8. Numerology Consultation -->
+                    <div class="directory-card" data-category="readings">
+                        <div class="card-category-badge">Intuitive Readings</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Numerology Consultation</h3>
+                        </div>
+                        <p class="service-desc">Analyzes the vibrations of numbers associated with your birth date and name. Uncovers personality traits, life purpose, strengths, challenges, and opportunities.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Numerology%20Consultation." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 9. Meditation Sessions -->
+                    <div class="directory-card" data-category="programs">
+                        <div class="card-category-badge">Programs & Classes</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Meditation Sessions</h3>
+                        </div>
+                        <p class="service-desc">Guided meditation sessions designed to promote relaxation, mindfulness, and inner peace. Helps reduce stress, improve focus, and strengthen emotional well-being.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Meditation%20Session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 10. Spiritual Counselling -->
+                    <div class="directory-card" data-category="counsel">
+                        <div class="card-category-badge">Counsel & Coaching</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Spiritual Counselling</h3>
+                        </div>
+                        <p class="service-desc">Provides guidance to navigate life's challenges with greater awareness and purpose. Focuses on inner healing, self-discovery, and spiritual growth.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Spiritual%20Counselling%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 11. Personal Counselling -->
+                    <div class="directory-card" data-category="counsel">
+                        <div class="card-category-badge">Counsel & Coaching</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Personal Counselling</h3>
+                        </div>
+                        <p class="service-desc">Offers a safe, supportive space to discuss emotional, personal, and life-related concerns. Helps individuals gain clarity, confidence, and practical solutions.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Personal%20Counselling%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 12. Vastu Consultation -->
+                    <div class="directory-card" data-category="vastu">
+                        <div class="card-category-badge">Vastu & Space</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Vastu Consultation</h3>
+                        </div>
+                        <p class="service-desc">Evaluates energy flow and spatial arrangement of your space. Recommendations are provided to create a harmonious environment enhancing health, prosperity, and well-being.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Vastu%20Consultation." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 13. DMIT Test -->
+                    <div class="directory-card" data-category="programs">
+                        <div class="card-category-badge">Programs & Classes</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">DMIT Test</h3>
+                        </div>
+                        <p class="service-desc">The Dermatoglyphics Multiple Intelligence Test is a scientific fingerprint assessment identifying innate talents, learning styles, strengths, and development areas.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20DMIT%20Test." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 14. Blindfold Training -->
+                    <div class="directory-card" data-category="programs">
+                        <div class="card-category-badge">Programs & Classes</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Blindfold Training</h3>
+                        </div>
+                        <p class="service-desc">A unique program designed to enhance concentration, intuition, memory, and sensory awareness. Techniques help strengthen mental abilities, confidence, and cognitive development.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Blindfold%20Training%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 16. Energy Healing -->
+                    <div class="directory-card" data-category="energy">
+                        <div class="card-category-badge">Energy Healing</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Energy Healing</h3>
+                        </div>
+                        <p class="service-desc">Focuses on balancing and restoring the body's natural energy systems. Helps release blockages, reduce stress, and support emotional and physical wellness.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20an%20Energy%20Healing%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 17. Chakra Balancing -->
+                    <div class="directory-card" data-category="energy">
+                        <div class="card-category-badge">Energy Healing</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Chakra Balancing</h3>
+                        </div>
+                        <p class="service-desc">Works to align and harmonize the body's energy centers to improve emotional stability, mental clarity, and physical vitality. Supports overall well-being.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Chakra%20Balancing%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 18. Emotional Healing -->
+                    <div class="directory-card" data-category="energy">
+                        <div class="card-category-badge">Energy Healing</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Emotional Healing</h3>
+                        </div>
+                        <p class="service-desc">Helps release past emotional burdens, negative patterns, and unresolved feelings. It supports emotional resilience, self-awareness, and personal transformation.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20an%20Emotional%20Healing%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 19. Manifestation Guidance -->
+                    <div class="directory-card" data-category="readings">
+                        <div class="card-category-badge">Intuitive Readings</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Manifestation Guidance</h3>
+                        </div>
+                        <p class="service-desc">Helps individuals align thoughts, intentions, and actions with goals. Provides techniques to strengthen focus, positivity, belief systems, and desired outcomes.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Manifestation%20Guidance%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 20. Relationship Guidance -->
+                    <div class="directory-card" data-category="counsel">
+                        <div class="card-category-badge">Counsel & Coaching</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Relationship Guidance</h3>
+                        </div>
+                        <p class="service-desc">Offers insights and support for personal, family, and professional relationships. Designed to improve communication, understanding, and emotional connection.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Relationship%20Guidance%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 21. Career Guidance -->
+                    <div class="directory-card" data-category="counsel">
+                        <div class="card-category-badge">Counsel & Coaching</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Career Guidance</h3>
+                        </div>
+                        <p class="service-desc">Helps individuals identify suitable career paths based on strengths, interests, and goals. Provides clarity for educational, professional, and business decisions.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Career%20Guidance%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 22. Child Talent Assessment -->
+                    <div class="directory-card" data-category="programs">
+                        <div class="card-category-badge">Programs & Classes</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Child Talent Assessment</h3>
+                        </div>
+                        <p class="service-desc">Identifies a child's natural abilities, learning preferences, and developmental strengths. Provides valuable insights to nurture confidence and potential.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Child%20Talent%20Assessment." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 23. Home Vastu Consultation -->
+                    <div class="directory-card" data-category="vastu">
+                        <div class="card-category-badge">Vastu & Space</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Home Vastu Consultation</h3>
+                        </div>
+                        <p class="service-desc">A specialized Vastu assessment focused on creating positive energy within the home. Practical recommendations improve harmony, relationships, and health.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Home%20Vastu%20Consultation." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 24. Office & Business Vastu Consultation -->
+                    <div class="directory-card" data-category="vastu">
+                        <div class="card-category-badge">Vastu & Space</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Office & Business Vastu</h3>
+                        </div>
+                        <p class="service-desc">Evaluates energy dynamics of offices, shops, and business spaces to improve productivity, financial growth, team harmony, and business environments.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20an%20Office%20and%20Business%20Vastu%20Consultation." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 25. Intuition Development Programs -->
+                    <div class="directory-card" data-category="programs">
+                        <div class="card-category-badge">Programs & Classes</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Intuition Development Programs</h3>
+                        </div>
+                        <p class="service-desc">Designed to strengthen intuitive abilities and inner awareness. Participants learn techniques to improve perception, decision-making, and self-trust.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20an%20Intuition%20Development%20Program." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 26. Bhaktamar Healing Classes -->
+                    <div class="directory-card" data-category="programs">
+                        <div class="card-category-badge">Programs & Classes</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Bhaktamar Healing Classes</h3>
+                        </div>
+                        <p class="service-desc">Comprehensive training sessions that teach principles and practices of Bhaktamar Healing. Learn practical healing applications, suitable for all learning levels.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20enroll%20in%20Bhaktamar%20Healing%20Classes." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 27. Meditation Workshops -->
+                    <div class="directory-card" data-category="programs">
+                        <div class="card-category-badge">Programs & Classes</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Meditation Workshops</h3>
+                        </div>
+                        <p class="service-desc">Interactive workshops teaching meditation techniques for stress reduction, mindfulness, and personal growth. Offers practical tools for mental clarity.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20join%20a%20Meditation%20Workshop." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 28. Spiritual Growth Programs -->
+                    <div class="directory-card" data-category="programs">
+                        <div class="card-category-badge">Programs & Classes</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Spiritual Growth Programs</h3>
+                        </div>
+                        <p class="service-desc">Supports deeper self-discovery, spiritual awareness, and inner transformation. Guided practices help develop greater clarity and long-term purpose.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20join%20a%20Spiritual%20Growth%20Program." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 29. Personalized Healing Remedies -->
+                    <div class="directory-card" data-category="energy">
+                        <div class="card-category-badge">Energy Healing</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Personalized Healing Remedies</h3>
+                        </div>
+                        <p class="service-desc">Customized healing recommendations created based on specific needs. May include spiritual practices, affirmations, energy work, or wellness guidance.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20request%20Personalized%20Healing%20Remedies." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 30. Affirmations & Energy Practices -->
+                    <div class="directory-card" data-category="energy">
+                        <div class="card-category-badge">Energy Healing</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Affirmations & Energy Practices</h3>
+                        </div>
+                        <p class="service-desc">Combines positive affirmations with energy-based techniques to support personal growth. Regular practice helps strengthen confidence and alignment.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20an%20Affirmations%20and%20Energy%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 31. Online Consultations -->
+                    <div class="directory-card" data-category="counsel">
+                        <div class="card-category-badge">Counsel & Coaching</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Online Consultations</h3>
+                        </div>
+                        <p class="service-desc">Convenient virtual sessions allowing clients to access guidance and healing services from anywhere. Personalized support via secure online platforms.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20an%20Online%20Consultation." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 32. Offline Consultations -->
+                    <div class="directory-card" data-category="counsel">
+                        <div class="card-category-badge">Counsel & Coaching</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Offline Consultations</h3>
+                        </div>
+                        <p class="service-desc">In-person sessions offering personalized guidance, healing, and consultation services. Face-to-face interaction allows for deep connection.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20an%20In-Person%20Consultation." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 33. Group Healing Sessions -->
+                    <div class="directory-card" data-category="programs">
+                        <div class="card-category-badge">Programs & Classes</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Group Healing Sessions</h3>
+                        </div>
+                        <p class="service-desc">Brings together multiple participants to experience collective healing and positive energy work, promoting emotional and energetic well-being.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Group%20Healing%20Session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- 34. Stress Management & Wellness -->
+                    <div class="directory-card" data-category="counsel">
+                        <div class="card-category-badge">Counsel & Coaching</div>
+                        <div class="directory-card-header">
+                            <h3 class="service-title">Stress Management & Emotional Wellness</h3>
+                        </div>
+                        <p class="service-desc">A supportive program helping individuals manage stress, anxiety, and challenges. Practical techniques and guidance promote resilience and inner calm.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Stress%20Management%20session." target="_blank" class="directory-book-btn">Book on WhatsApp</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Connect Section -->
+        <section class="connect-section" id="connect">
+            <div class="section-container">
+                <div class="connect-box">
+                    <div class="connect-content">
+                        <span class="section-tag">Begin Your Alignment</span>
+                        <h2 class="connect-title">Still Unsure Which Pathway is Yours?</h2>
+                        <p class="connect-desc">
+                            Reach out with a short description of your current physical or emotional state. Dr. Vidisha will intuitively guide you toward the right session.
+                        </p>
+                        <div class="connect-platforms">
+                            <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20am%20unsure%20which%20session%20to%20pick%20and%20would%20like%20some%20guidance." target="_blank" class="platform-card whatsapp">
+                                <div class="platform-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                                <div class="platform-info">
+                                    <h3>Message on WhatsApp</h3>
+                                    <p>Ask questions and find custom recommendations directly.</p>
+                                </div>
+                                <span class="platform-action-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.jpg" alt="Soul Awakening Logo" class="logo-img">
+                    Soul Awakening
+                </a>
+                <p class="footer-tagline">Restoring peace, balance, and high-vibrational guidance to a grounded universe.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">All Offerings</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legal & Policies</h4>
+                <ul>
+                    <li><a href="legal.html#disclaimer">Medical Disclaimer</a></li>
+                    <li><a href="legal.html#privacy">Privacy Policy</a></li>
+                    <li><a href="legal.html#terms">Terms of Use</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Connect</h4>
+                <p><i class="fa-solid fa-phone"></i> (+91) 91673 62475</p>
+                <p><i class="fa-solid fa-envelope"></i> drvidisha2367@gmail.com</p>
+            </div>
+            <div class="footer-socials">
+                <h4>Social Pathways</h4>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/dr_vidisha?igsh=MW5wYTcyYzQ4Z3RxeA==" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20healing%20session." target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://youtube.com/@soul_awakeningg?si=DMohWuZnfwF0pjCx" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Soul Awakening. All rights reserved. Compliant with Information Technology Act of India.</p>
+            <p class="disclaimer">Disclaimer: Holistic wellness, energy alignment, and reiki sessions do not replace professional medical or psychiatric diagnosis and treatment.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20healing%20session." class="whatsapp-float" target="_blank" aria-label="Book appointment on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>

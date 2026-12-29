@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soul Awakening | Spiritual Healer & Intuitive Guide</title>
+    <meta name="description" content="A light-filled sanctuary for spiritual alignment, energy balancing, and holistic restoration with Soul Awakening. Connect via WhatsApp or Instagram.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Organic Background Blobs -->
+    <div class="blob-container">
+        <div class="organic-blob blob-1"></div>
+        <div class="organic-blob blob-2"></div>
+        <div class="organic-blob blob-3"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo" id="nav-logo">
+                <img src="assets/logo.jpg" alt="Soul Awakening Logo" class="logo-img">
+                Soul Awakening
+            </a>
+            <div class="header-right-side">
+                <nav class="nav-links" id="main-nav">
+                    <a href="index.html" class="active">Home</a>
+                    <a href="services.html">All Services</a>
+                    <a href="about.html">About Us</a>
+                </nav>
+                <div class="header-actions">
+                    <button class="soundscape-btn" id="sound-toggle" title="Toggle Soundscape" aria-label="Toggle Tibetan Singing Bowl Soundscape">
+                        <i class="fa-solid fa-volume-xmark"></i>
+                        <span class="sound-text">Ambient Sound</span>
+                    </button>
+                    <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20healing%20session." target="_blank" class="cta-btn" id="nav-book-btn">Book Session</a>
+                    <button class="mobile-nav-toggle" id="mobile-menu-btn" aria-label="Toggle Navigation Menu">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Split Hero Section -->
+        <section class="hero-split-section" id="hero">
+            <div class="hero-split-container">
+                <!-- Left Sticky Side -->
+                <div class="hero-left-sticky">
+                    <div class="sticky-hero-main">
+                        <h1 class="hero-title">Align your energy,<br>heal your soul.</h1>
+                        <a href="#featured" class="hero-link">Explore Offerings <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="sticky-hero-footer">
+                        <p class="hero-intro-text">
+                            Welcome to a light-filled sanctuary of transformation. Through customized sound therapy, reiki channels, and intuitive guidance, let us align your path.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Middle Scrollable Column (Staggered Overlapping Cards) -->
+                <div class="hero-middle-scrollable">
+                    <div class="scroll-card-deck">
+                        <div class="parallax-card-wrapper card-stagger-right" data-index="1" data-caption="— PATHWAY: MEDITATION">
+                            <div class="scroll-image-card">
+                                <img src="assets/meditation_hero.jpg" alt="Woman meditating outdoors at sunset">
+                            </div>
+                        </div>
+                        <div class="parallax-card-wrapper card-stagger-left" data-index="2" data-caption="— GUIDANCE: COUNSELLING">
+                            <div class="scroll-image-card">
+                                <img src="assets/counselling_hero.jpg" alt="Two women during a spiritual counselling session">
+                            </div>
+                        </div>
+                        <div class="parallax-card-wrapper card-stagger-center" data-index="3" data-caption="— HARMONY: NUMEROLOGY">
+                            <div class="scroll-image-card">
+                                <img src="assets/numerology_hero.jpg" alt="Numerology date grid calculation work area">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Sticky Column (Captions) -->
+                <div class="hero-right-sticky">
+                    <div class="sticky-caption-wrapper">
+                        <div class="hero-scroll-caption" id="active-hero-caption">
+                            — PATHWAY: MEDITATION
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ambient Sound Indicator Bar -->
+        <div class="soundscape-indicator-bar" id="soundscape-bar">
+            <div class="soundscape-bar-content">
+                <span class="ripple-wave"></span>
+                <p>Ethereal Tibetan bowl soundscape playing at 432Hz. Best enjoyed with headphones.</p>
+            </div>
+        </div>
+
+        <!-- Breathe Section -->
+        <section class="breathe-section" id="breathe">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Centering Exercise</span>
+                    <h2 class="section-title">The Breath of Calm</h2>
+                    <p class="section-subtitle">Take a brief pause. Let this interactive breathing guide bring you back into the present moment.</p>
+                </div>
+
+                <div class="breath-widget-container">
+                    <div class="breath-outer-circle" id="breath-circle-container">
+                        <div class="breath-inner-circle" id="breath-circle"></div>
+                        <div class="breath-label-container">
+                            <span class="breath-action" id="breath-text">Inhale</span>
+                            <span class="breath-timer" id="breath-timer">4s</span>
+                        </div>
+                    </div>
+                    
+                    <div class="breath-controls">
+                        <button class="breath-control-btn active" id="breath-start-btn">Start Breathing</button>
+                        <button class="breath-control-btn" id="breath-pause-btn" style="display: none;">Pause</button>
+                        <p class="breath-hint">Harmonize your nervous system with just a few deep breaths.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Services Section -->
+        <section class="featured-services-section" id="featured">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Offerings</span>
+                    <h2 class="section-title">Featured Services</h2>
+                    <p class="section-subtitle">A selection of core healing pathways. Choose a session to begin your alignment journey.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <div class="service-badge">Popular</div>
+                        <div class="service-header-part">
+                            <div class="service-icon"><i class="fa-solid fa-circle-notch"></i></div>
+                            <h3 class="service-title">Seven Chakra Healing</h3>
+                        </div>
+                        <p class="service-desc">A holistic healing practice that helps balance and activate the body's seven energy centers (chakras). It aims to restore emotional, mental, physical, and spiritual well-being, improving overall wellness.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Seven%20Chakra%20Healing%20session." target="_blank" class="book-service-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card">
+                        <div class="service-header-part">
+                            <div class="service-icon"><i class="fa-solid fa-hands-holding"></i></div>
+                            <h3 class="service-title">Bhaktamar Healing</h3>
+                        </div>
+                        <p class="service-desc">A spiritual healing technique based on the sacred Bhaktamar Stotra. It utilizes powerful vibrations and positive energies to promote emotional balance, protection, and spiritual growth.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Bhaktamar%20Healing%20session." target="_blank" class="book-service-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <div class="service-header-part">
+                            <div class="service-icon"><i class="fa-solid fa-hat-wizard"></i></div>
+                            <h3 class="service-title">Jain Tarot Card Reading</h3>
+                        </div>
+                        <p class="service-desc">A spiritual guidance session combining intuitive wisdom with Jain principles. Cards are used to gain clarity on life situations, relationships, career, and personal growth.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Jain%20Tarot%20Card%20Reading%20session." target="_blank" class="book-service-btn">Book on WhatsApp</a>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card">
+                        <div class="service-header-part">
+                            <div class="service-icon"><i class="fa-solid fa-calculator"></i></div>
+                            <h3 class="service-title">Numerology Consultation</h3>
+                        </div>
+                        <p class="service-desc">Analyzes the vibrations of numbers associated with your birth date and name. Uncovers personality traits, life purpose, strengths, challenges, and opportunities.</p>
+                        <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20Numerology%20Consultation." target="_blank" class="book-service-btn">Book on WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="catalog-link-container">
+                    <a href="services.html" class="view-all-services-btn">View All Offerings <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section" id="testimonials">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Reviews</span>
+                    <h2 class="section-title">Words of Light</h2>
+                    <p class="section-subtitle">Read reflections from individuals who have found grounding and alignment in our sessions.</p>
+                </div>
+
+                <div class="testimonials-slider-container">
+                    <div class="testimonial-slider" id="testimonial-slider">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-slide active">
+                            <div class="testimonial-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonial-quote"><strong>"A Life-Changing Experience"</strong><br>I approached Dr. Vidisha during one of the most stressful phases of my life. Her healing sessions helped me find emotional balance and inner peace. I feel calmer, more confident, and grateful for this beautiful journey.</p>
+                            <div class="testimonial-author">
+                                <span class="author-name">Ananya Mehta</span>
+                                <span class="author-service">Spiritual Healing</span>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonial-quote"><strong>"Clarity When I Needed It Most"</strong><br>The numerology consultation and guidance gave me a fresh perspective on my career and personal life. Every session felt genuine, thoughtful, and deeply insightful.</p>
+                            <div class="testimonial-author">
+                                <span class="author-name">Rahul Sen</span>
+                                <span class="author-service">Numerology & Guidance</span>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonial-quote"><strong>"Positive Changes at Home"</strong><br>After following Dr. Vidisha's Vastu recommendations, our home feels much more peaceful and positive. We noticed a significant difference in the overall energy and harmony.</p>
+                            <div class="testimonial-author">
+                                <span class="author-name">Priya Sharma</span>
+                                <span class="author-service">Home Vastu Consultation</span>
+                            </div>
+                        </div>
+
+                        <!-- Slide 4 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonial-quote"><strong>"Healing Beyond Expectations"</strong><br>Seven Chakra Healing helped me release emotional stress that I had been carrying for years. I left every session feeling lighter, more positive, and deeply connected with myself.</p>
+                            <div class="testimonial-author">
+                                <span class="author-name">Vikram Malhotra</span>
+                                <span class="author-service">Seven Chakra Healing</span>
+                            </div>
+                        </div>
+
+                        <!-- Slide 5 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonial-quote"><strong>"A Compassionate Guide"</strong><br>What I appreciate most about Dr. Vidisha is her patience and kindness. She listens without judgment and offers practical as well as spiritual guidance. Every conversation leaves me feeling hopeful.</p>
+                            <div class="testimonial-author">
+                                <span class="author-name">Sneha Kapoor</span>
+                                <span class="author-service">Spiritual Counselling</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide Navigation Dots -->
+                    <div class="slider-dots" id="slider-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                        <span class="dot" data-index="3"></span>
+                        <span class="dot" data-index="4"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Connect Section (WhatsApp & Instagram Links) -->
+        <section class="connect-section" id="connect">
+            <div class="section-container">
+                <div class="connect-box">
+                    <div class="connect-content">
+                        <span class="section-tag">Begin Your Alignment</span>
+                        <h2 class="connect-title">Book an Appointment</h2>
+                        <p class="connect-desc">
+                            All sessions are custom-tailored to your current energetic field. You can book an appointment or send general enquiries directly via WhatsApp or Instagram.
+                        </p>
+                        
+                        <div class="connect-platforms">
+                            <!-- WhatsApp Panel -->
+                            <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20healing%20session." target="_blank" class="platform-card whatsapp">
+                                <div class="platform-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                                <div class="platform-info">
+                                    <h3>Message on WhatsApp</h3>
+                                    <p>Fast bookings, scheduling coordination, and instant enquiries.</p>
+                                </div>
+                                <span class="platform-action-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                            </a>
+
+                            <!-- Instagram Panel -->
+                            <a href="https://www.instagram.com/dr_vidisha?igsh=MW5wYTcyYzQ4Z3RxeA==" target="_blank" class="platform-card instagram">
+                                <div class="platform-icon"><i class="fa-brands fa-instagram"></i></div>
+                                <div class="platform-info">
+                                    <h3>Follow on Instagram</h3>
+                                    <p>Explore daily oracle card reviews, healing sound bits, and wellness guidance.</p>
+                                </div>
+                                <span class="platform-action-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Portrait Visual -->
+                    <div class="connect-visual-wrapper">
+                        <img src="assets/healer_portrait.jpg" alt="Dr. Vidisha Healer Portrait" class="connect-image">
+                        <div class="connect-image-ring"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.jpg" alt="Soul Awakening Logo" class="logo-img">
+                    Soul Awakening
+                </a>
+                <p class="footer-tagline">Restoring peace, balance, and high-vibrational guidance to a grounded universe.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">All Offerings</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legal & Policies</h4>
+                <ul>
+                    <li><a href="legal.html#disclaimer">Medical Disclaimer</a></li>
+                    <li><a href="legal.html#privacy">Privacy Policy</a></li>
+                    <li><a href="legal.html#terms">Terms of Use</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Connect</h4>
+                <p><i class="fa-solid fa-phone"></i> (+91) 91673 62475</p>
+                <p><i class="fa-solid fa-envelope"></i> drvidisha2367@gmail.com</p>
+            </div>
+            <div class="footer-socials">
+                <h4>Social Pathways</h4>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/dr_vidisha?igsh=MW5wYTcyYzQ4Z3RxeA==" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20healing%20session." target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://youtube.com/@soul_awakeningg?si=DMohWuZnfwF0pjCx" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Soul Awakening. All rights reserved. Compliant with Information Technology Act of India.</p>
+            <p class="disclaimer">Disclaimer: Holistic wellness, energy alignment, and reiki sessions do not replace professional medical or psychiatric diagnosis and treatment.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919167362475?text=Hi%20Soul%20Awakening,%20I%20would%20like%20to%20book%20a%20healing%20session." class="whatsapp-float" target="_blank" aria-label="Book appointment on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
