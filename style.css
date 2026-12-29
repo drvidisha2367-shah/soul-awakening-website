@@ -1911,6 +1911,42 @@ a {
     font-style: normal;
 }
 
+/* --- Booking button on phones (the header button is hidden there) --- */
+.mobile-book-btn {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    .mobile-book-btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding: 14px 24px;
+    }
+
+    .nav-links a.mobile-book-btn,
+    .nav-links a.mobile-book-btn:hover {
+        color: #ffffff;
+    }
+
+    .nav-links a.mobile-book-btn::after {
+        display: none;
+    }
+
+    .hero-book-btn {
+        margin: 20px 0;
+    }
+}
+
+/* --- Tappable phone and email in the footer --- */
+.footer-contact p a {
+    color: inherit;
+}
+
+.footer-contact p a:hover {
+    text-decoration: underline;
+}
+
 @media (max-width: 991px) {
     .legal-grid {
         grid-template-columns: 1fr;
@@ -1996,4 +2032,3 @@ a {
         gap: 20px !important;
     }
 }
-
