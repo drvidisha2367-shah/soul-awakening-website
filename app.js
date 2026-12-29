@@ -363,4 +363,62 @@ document.addEventListener('DOMContentLoaded', () => {
         // Run once on load to position elements correctly
         handleScroll();
     }
+
+    // ==========================================
+    // YouTube video in the home page hero
+    // ==========================================
+    const heroVideo = document.getElementById('hero-video');
+
+    if (heroVideo) {
+        const frame = document.getElementById('hero-video-frame');
+        const soundBtn = document.getElementById('hero-video-sound');
+        const ids = heroVideo.dataset.videos.split(',').map(id => id.trim()).filter(Boolean);
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // Browsers only allow a video to start by itself when it is muted
+        const params = new URLSearchParams({
+            autoplay: reduceMotion ? '0' : '1',
+            mute: '1',
+            playsinline: '1',
+            loop: '1',
+            rel: '0',
+            enablejsapi: '1',
+            origin: window.location.origin
+        });
+
+        let path = 'videoseries';
+        if (ids.length > 0) {
+            path = ids[0];
+            // YouTube needs the full list here, the first video included, to play in order and loop
+            params.set('playlist', ids.join(','));
+        } else {
+            params.set('list', heroVideo.dataset.playlist);
+        }
+
+        const iframe = document.createElement('iframe');
+        iframe.title = 'Videos from Dr. Vidisha on YouTube';
+        iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        iframe.allowFullscreen = true;
+        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+        iframe.src = `https://www.youtube-nocookie.com/embed/${path}?${params}`;
+        frame.appendChild(iframe);
+
+        const send = (func) => iframe.contentWindow.postMessage(
+            JSON.stringify({ event: 'command', func, args: [] }), 'https://www.youtube-nocookie.com');
+
+        let muted = true;
+        iframe.addEventListener('load', () => { soundBtn.hidden = false; });
+        soundBtn.addEventListener('click', () => {
+            muted = !muted;
+            send(muted ? 'mute' : 'unMute');
+            if (!muted) {
+                send('playVideo');
+                // Stop the singing bowl sound so the two don't play together
+                if (soundToggle && isPlayingSound) soundToggle.click();
+            }
+            soundBtn.setAttribute('aria-pressed', String(!muted));
+            soundBtn.querySelector('span').textContent = muted ? 'Turn sound on' : 'Turn sound off';
+            soundBtn.querySelector('i').className = `fa-solid ${muted ? 'fa-volume-xmark' : 'fa-volume-high'}`;
+        });
+    }
 });

@@ -1911,6 +1911,107 @@ a {
     font-style: normal;
 }
 
+/* --- YouTube video in the home page hero --- */
+.hero-video {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 80px;
+}
+
+.hero-video-frame {
+    height: clamp(420px, calc(100vh - 270px), 640px);
+    max-width: 100%;
+    aspect-ratio: 9 / 16;
+    border-radius: 24px;
+    overflow: hidden;
+    background: var(--color-text) url('assets/healer_portrait.jpg') center / cover;
+    box-shadow: var(--shadow-medium);
+}
+
+.hero-video-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.hero-video-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.hero-video-sound,
+.hero-video-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 10px 18px;
+    border: 1px solid var(--color-border-hover);
+    border-radius: 50px;
+    background-color: var(--color-white);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.hero-video-sound[hidden] {
+    display: none;
+}
+
+.hero-video-sound:hover,
+.hero-video-link:hover {
+    border-color: var(--color-gold);
+}
+
+@media (min-width: 1025px) {
+    .hero-middle-scrollable {
+        padding-top: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Bring the video up so it shows as soon as the page opens */
+    .hero-split-container {
+        padding-top: 24px;
+        gap: 24px;
+    }
+
+    .hero-left-sticky {
+        display: contents;
+    }
+
+    .sticky-hero-main {
+        gap: 12px;
+    }
+
+    .sticky-hero-footer {
+        order: 3;
+    }
+
+    .hero-middle-scrollable {
+        order: 2;
+        padding-top: 0;
+        padding-bottom: 40px;
+    }
+
+    .hero-video {
+        margin-bottom: 48px;
+    }
+
+    .hero-video-frame {
+        width: 100%;
+        max-width: 340px;
+        height: auto;
+    }
+}
+
 /* --- Booking button on phones (the header button is hidden there) --- */
 .mobile-book-btn {
     display: none;
@@ -1934,7 +2035,7 @@ a {
     }
 
     .hero-book-btn {
-        margin: 20px 0;
+        margin: 8px 0 4px;
     }
 }
 
